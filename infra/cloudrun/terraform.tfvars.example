@@ -1,0 +1,5 @@
+project_id   = "agentic-infra"
+region       = "europe-west4"
+image        = "europe-docker.pkg.dev/agentic-infra/agents/orchestrator:latest"
+service_name = "agentic-orchestrator"
+network      = "agentic-vpc"

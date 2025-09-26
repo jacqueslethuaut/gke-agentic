@@ -1,0 +1,19 @@
+project_id = "agentic-infra"
+region     = "europe-west4"
+
+# Noms du VPC et du sous-réseau 
+network = "agentic-infra"
+subnet  = "agentic-subnet"
+
+agents = [
+  {
+    name  = "agent1"
+    image = "europe-docker.pkg.dev/agentic-infra/agents/agent1:latest"
+    port  = 8080
+  },
+  {
+    name  = "agent2"
+    image = "europe-docker.pkg.dev/agentic-infra/agents/agent2:latest"
+    port  = 8080
+  }
+]
